@@ -3,9 +3,9 @@ Awesome MDM Developer
 <img alt="License" src="https://img.shields.io/github/license/petarov/google-app-ids?style=for-the-badge">
 =========================
 
-Mobile Device Management `MDM` developer resources: guides, documentation, communities and open source software.
+Mobile Device Management `MDM` developer resources: guides, documentation, communities and open-source software.
 
-**NOTE**: Please do not open pull requests with links to non-open source software!
+⚠️ Please do not open pull requests with links to non-open-source software!
 
 # Contents
 
@@ -32,19 +32,19 @@ Mobile Device Management `MDM` developer resources: guides, documentation, commu
   * [Deployment Reference for iPhone and iPad](https://support.apple.com/guide/deployment-reference-ios/welcome/web)
   * [Deployment Reference for Mac](https://support.apple.com/guide/deployment-reference-macos/welcome/web)
   * [Over-the-Air Profile Delivery](https://developer.apple.com/library/archive/documentation/NetworkingInternet/Conceptual/iPhoneOTAConfiguration/OTASecurity/OTASecurity.html#//apple_ref/doc/uid/TP40009505-CH3-SW1) - OTA enrollment and configuration documentation
-  * [Device management](https://developer.apple.com/documentation/devicemanagement) - Apple's device management APIs documentation. Also includes automated device enrollments and apps and books cloud APIs.
-  * [Mobile Device Management Settings](https://support.apple.com/guide/mdm/welcome/web) - MDM settings info for IT administrators
+  * [Device management](https://developer.apple.com/documentation/devicemanagement) - Apple's device management APIs documentation. Also covers Automated Device Enrollment and the Apps and Books cloud APIs.
+  * [Mobile Device Management Settings](https://support.apple.com/guide/mdm/welcome/web) - MDM settings information for IT administrators
   * [Apple Seed](https://appleseed.apple.com/sp/welcome) - Test pre-release software products (*Requires an Apple developer account*)
   * [Developer downloads](http://developer.apple.com/download/) (*Requires an Apple developer account*)
 
 ## People & Communities :loudspeaker:
   
-  * [WWDC Device management](https://developer.apple.com/videos/all-videos/?q=mdm) videos - Videos that cover all the MDM features released on yearly basis by Apple.
-  * [WWDC Enterprise](https://developer.apple.com/videos/education-enterprise) topic videos - Includes the complete set of enterprise features released on yearly basis by Apple.
-  * [Open Feedback Assistant](https://github.com/feedback-assistant/reports) - Similar to Open Radar, but it's easier to fill out reports and hosted on GitHub, which has better search.
-  * [Open Radar](https://openradar.appspot.com) - (legacy) A public database of issues opened by users. Contains many MDM issues as well. Open Radar is a non-Apple initiative.
+  * [WWDC Device management videos](https://developer.apple.com/videos/all-videos/?q=mdm) - Videos covering all MDM features Apple releases each year
+  * [WWDC Enterprise topic videos](https://developer.apple.com/videos/education-enterprise) - Covers the full set of enterprise features Apple releases each year
+  * [Open Feedback Assistant](https://github.com/feedback-assistant/reports) - Similar to Open Radar, but easier for filing reports, and hosted on GitHub with better search
+  * [Open Radar](https://openradar.appspot.com) - `legacy` A non-Apple-run public database of user-submitted issues, including many MDM-related ones
   * [Apple Developer RSS Feed](https://developer.apple.com/news/releases/rss/releases.rss) - Includes info about firmware releases
-  * [Mac Admins Slack](https://www.macadmins.org) - A community that discusses issues they face with Apple devices.
+  * [Mac Admins Slack](https://www.macadmins.org) - A community for discussing issues with Apple devices
   * [Mac Admins Podcast](https://podcast.macadmins.org)
 
 ## Tools :hammer_and_wrench:
@@ -66,8 +66,8 @@ Mobile Device Management `MDM` developer resources: guides, documentation, commu
   
   * [Android Enterprise guide](https://developers.google.com/android/work) 
   * [Android enterprise features](https://developer.android.com/about/versions/12/work) - Overview of the latest enterprise features
-  * [Android Management API](https://developers.google.com/android/management) - Google's API for enrollment and management of Android enterprises and devices
-  * [Google Play EMM API](https://developers.google.com/android/work/play/emm-api) `deprecated`
+  * [Android Management API](https://developers.google.com/android/management) - Google API for enrolling and managing Android enterprises and devices
+  * [Google Play EMM API](https://developers.google.com/android/work/play/emm-api) - `deprecated` Google API for enrolling and managing Android enterprises and devices
 
 ## People & Communities :loudspeaker:
 
@@ -83,7 +83,7 @@ Mobile Device Management `MDM` developer resources: guides, documentation, commu
 
   * [Kiosk App Generator](https://gen.bayton.org/kiosk/) - Bayton's Kiosk App Generator
   * [Web App Generator](https://gen.bayton.org/webapp/) - Wrap any URL in a signed Android app, ready to deploy via your EMM
-  * [petarov/google-android-app-ids](https://github.com/petarov/google-android-app-ids) - A list of package names, links and genres for Android apps made by Google on the Play Store
+  * [petarov/google-android-app-ids](https://github.com/petarov/google-android-app-ids) - A list of package names, links, and genres for Android apps made by Google on the Play Store
   * [googlesamples/android-testdpc](https://github.com/googlesamples/android-testdpc) - Test DPC is an app designed to help test applications and platforms in an Android work profile
   * [Headwind MDM](https://h-mdm.com/open-source/) - Headwind MDM is a Mobile Device Management platform for Android devices, designed for corporate app developers and IT managers.
 
