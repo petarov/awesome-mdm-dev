@@ -51,15 +51,14 @@ Mobile Device Management `MDM` developer resources: guides, documentation, commu
   
   * [Apple Configurator](https://support.apple.com/apple-configurator) - Configure and deploy payloads and profiles to Apple devices
   * [apple/device-management](http://github.com/apple/device-management) - Apple Device Management Client Schema: YAML files on GitHub from which Apple's MDM docs are built
-  * [MicroMDM](https://github.com/micromdm/micromdm) - An open source Mobile Device Management server for Apple Devices
   * [NanoMDM](https://github.com/micromdm/nanomdm) - A minimalist open source Apple MDM server heavily inspired by MicroMDM
+  * [MicroMDM](https://github.com/micromdm/micromdm) - An open source Mobile Device Management server for Apple Devices. Features-frozen and now in maintenance mode; use NanoMDM.
   * [petarov/apple-bundle-ids](https://github.com/petarov/apple-bundle-ids) - List of Apple native app bundle IDs which updates automatically on changes from Apple
   * [petarov/appstore-web-search](https://vexelon.net/asws/) - Search iTunes apps by name or id
   * [petarov/apns-push-cmd](https://github.com/petarov/apns-push-cmd) - Command line tool for sending app and MDM push notifications
   * [ProfileCreator](https://github.com/ProfileCreator/ProfileCreator) - macOS app to create standard or customized configuration profiles
   * [clo4/apple_device_identifiers](https://github.com/clo4/apple_device_identifiers) - A best-effort compilation of Apple's device identifiers
   * [m1stadev/AppleReleases](https://github.com/m1stadev/AppleReleases) - Get notifications in your Discord server of any software releases from Apple
-  * [petarov/query-apple-firmware-updates](https://vexelon.net/qadfu/) - Search iOS, iPadOS, tvOS devices firmware updates
   * [github.com/macadmins/sofa](https://github.com/macadmins/sofa) - SOFA: Simple Organized Feed for Apple Software Updates
 
 # Google (Android)
