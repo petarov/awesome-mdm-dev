@@ -64,13 +64,14 @@ Mobile Device Management `MDM` developer resources: guides, documentation, commu
 # Google (Android)
 ## Resources :bookmark_tabs:
   
-  * [Android Enterprise](https://developers.google.com/android/work) guide
+  * [Android Enterprise guide](https://developers.google.com/android/work) 
   * [Android enterprise features](https://developer.android.com/about/versions/12/work) - Overview of the latest enterprise features
   * [Android Management API](https://developers.google.com/android/management) - Google's API for enrollment and management of Android enterprises and devices
   * [Google Play EMM API](https://developers.google.com/android/work/play/emm-api) `deprecated`
 
 ## People & Communities :loudspeaker:
 
+  * [Android Enterprise Customer Community](https://www.androidenterprise.community/) - A place to learn and discuss for everyone setting up, managing and using Android for work
   * [Android Enterprise EMM Provider community](https://emm.androidenterprise.dev) - A technical integration community for developers of enterprise mobility management solutions
   * [Jason Bayton](https://bayton.org)'s blog - Accredited Enterprise Mobility (MDM) and validated Android Enterprise Expert
   * [#android-management-api](https://stackoverflow.com/questions/tagged/android-management-api) on stack overflow
