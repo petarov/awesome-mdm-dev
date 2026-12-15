@@ -60,6 +60,7 @@ Mobile Device Management `MDM` developer resources: guides, documentation, commu
   * [clo4/apple_device_identifiers](https://github.com/clo4/apple_device_identifiers) - A best-effort compilation of Apple's device identifiers
   * [m1stadev/AppleReleases](https://github.com/m1stadev/AppleReleases) - Get notifications in your Discord server of any software releases from Apple
   * [github.com/macadmins/sofa](https://github.com/macadmins/sofa) - SOFA: Simple Organized Feed for Apple Software Updates
+  * [CMiller-cli/apple-tv-mdm-fleet-kit](https://github.com/CMiller-cli/apple-tv-mdm-fleet-kit) - MIT-licensed Apple TV MDM deployment templates (Jamf Pro, Mosyle, Kandji, Intune, DDM) with a Python plist validator and cross-VLAN firewall reference
 
 # Google (Android)
 ## Resources :bookmark_tabs:
